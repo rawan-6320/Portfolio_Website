@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: aliceblue;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 999;
+    opacity: 90%;
+    padding: 1em 1.875em;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    color: rgb(3, 3, 83);
+    font-weight: 700;
+    font-size: 1.8em;
+    padding-right: 1.25em;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(3, 3, 83);
+    font-weight: 500;
+    font-size: 1.55;
+    padding-right: 10px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a:active {
+    color: #0e2a99;
+}
+
+section {
+    padding: 100px 200px;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url(../pictures/main_bg.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.main h2 {
+    color: aliceblue;
+}
+
+.main-span {
+    padding-top: 3px;
+    font-size: 3em;
+    font-weight: 800;
+}
+
+.main h3 {
+    color: rgb(206, 232, 255);
+    padding-top: 2px;
+
+}
+
+.main-btn {
+    margin: 1.5em 0;
+    display: inline-block;
+    height: 50px;
+    width: 170px;
+    text-align: center;
+    padding-top: 0.75em;
+    border-radius: 10px;
+    background-color: rgb(234, 234, 238);
+    text-decoration: none;
+    color: rgb(6, 20, 93);
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: 0.75s ease;
+}
+
+.main-btn:hover,
+.main-btn:active,
+.main-btn:focus {
+    background-color: rgba(255, 254, 253, 0.7);
+}
+
+.main-icons a {
+    color: aliceblue;
+    font-size: 1.8em;
+    padding-right: 1.25em;
+    font-weight: 300;
+    padding-top: 5px;
+    transition: 0.75s ease;
+}
+
+.main-icons a:hover,
+.main-icons a:active,
+.main-icons a:focus {
+    font-size: 1.9em
+}
+
+
+.title {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: rgb(6, 20, 93);
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+    gap: 2.1em;
+}
+
+.card {
+    width: 25em;
+    height: 30%;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 1px 5px 20px rgb(160, 157, 157);
+    border: none;
+    border-radius: 20px;
+    transition: 0.75s ease;
+}
+
+.services-icon i {
+    font-size: 3.12em;
+    padding-top: 12px;
+    margin-bottom: 15px;
+    color: rgb(6, 20, 93);
+}
+
+.info h3 {
+    color: rgb(6, 20, 93);
+    font-size: 1.2em;
+    margin: 10px;
+    font-weight: 700;
+}
+
+.info p {
+    font-weight: 500;
+}
+
+.card:hover , 
+.card:active,
+.card:focus {
+    transform: scale(1.1);
+}
+
+.projects {
+    margin-top: 5.185em;
+    background-color: rgb(6, 20, 93);
+    width: 100%;
+}
+
+.projecte-con {
+    justify-content: space-around;
+}
+
+.projects-h3 {
+    color: aliceblue;
+}
+
+.project .content {
+    margin-top: 25px;
+    gap: 0.25em;
+}
+
+.project-card {
+    background-color: #fff;
+    border: 1px solid #fff;
+    min-height: 15em;
+    width: 25em;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: 0.75s ease;
+}
+
+.project-card:hover ,
+.project-card:active ,
+.project-card:focus
+
+{
+    transform: scale(1.1);
+}
+
+.project-img img {
+    width: 100%;
+}
+
+.project-card:hover img {
+    opacity: 0.9;
+}
+
+.project-info h3 {
+    margin: 10px;
+    color: rgb(6, 20, 93);
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.project-info a {
+    margin: 0.25em 0em;
+    display: inline-block;
+    height: 50px;
+    width: 150px;
+    text-align: center;
+    padding-top: 0.75em;
+    border-radius: 10px;
+    color: rgb(234, 234, 238);
+    text-decoration: none;
+    background-color: rgb(6, 20, 93);
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: 0.75s ease;
+}
+
+.project-info a:hover , 
+.project-info a:active , 
+.project-info a:focus
+ {
+    background-color: rgb(6, 20, 93, 0.8);
+}
+
+.contact {
+    background-color: #f5f5f5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact .title {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #06145d;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-container input,
+.contact-container textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+.contact-container button {
+    background-color: #06145d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-container button:hover {
+    background-color: #0e2a99;
+}
+
+footer {
+    background-color: rgb(6, 20, 93);
+    color: aliceblue;
+    display: flex;
+    padding: 15px;
+    justify-content: space-between;
+
+}
+
+.copyright {
+    font-size: 1.25em;
+    font-weight: 600;
+    color: #98a3cf;
+    padding-top: 0.82em;
+}
+
+.copyright span {
+    color: #fff;
+}
+
+.footer-icons a {
+    color: aliceblue;
+    font-size: 2.5em;
+    padding-right: 0.825em;
+}
+
+@media (max-width: 1024px) {
+    section {
+        padding: 60px 20px;
+    }
+
+    .main-span {
+        font-size: 2em;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header {
+        padding: 10px 15px;
+    }
+
+    nav a {
+        font-size: 1.2em;
+    }
+
+    .card,
+    .project-card {
+        width: 90%;
+    }
+
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 13px;
+    }
+
+    header {
+        flex-direction: row;
+        text-align: center;
+        gap: 0.5em;
+    }
+
+    nav a {
+        padding: 3px 0;
+    }
+
+    .main {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .main-btn {
+        width: 80%;
+    }
+
+    .project-info a {
+        width: 100%;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+
+
+    nav a {
+        display: block;
+        padding: 5px 0;
+    }
+
+
+    .main-span {
+        font-size: 1.5em;
+    }
+
+    .main h3 {
+        font-size: 1em;
+    }
+
+    .card {
+        width: 95%;
+    }
+
+    .contact-container {
+        width: 100%;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
